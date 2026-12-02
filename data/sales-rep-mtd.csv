@@ -1,7 +1,13 @@
 Rep,Appts,Run,Present,Sold,NetSold,DemoPct,NSLI,NetCloseRate,Revenue
-Nathan Adams,1,0,0,0,0,0.00,0.00,0.00,0.00
-Melanie Streeter,1,0,0,0,0,0.00,0.00,0.00,0.00
-Edward Pezzelli,1,0,0,0,0,0.00,0.00,0.00,0.00
+Brendan Leach,1,1,1,1,1,1.00,24890.00,1.00,24890.00
+Tom Migliaccio,3,2,2,1,1,1.00,9972.99,0.50,19945.97
+Unassigned,14,0,0,0,0,0.00,0.00,0.00,0.00
+Michael Dusiewicz,2,2,2,1,1,1.00,1420.00,0.50,2840.00
+Valio Dimitrov,3,2,2,0,0,1.00,0.00,0.00,0.00
+Nathan Adams,2,1,1,0,0,1.00,0.00,0.00,0.00
+Melanie Streeter,2,0,0,0,0,0.00,0.00,0.00,0.00
+Kevin Costa,2,2,2,0,0,1.00,0.00,0.00,0.00
+Ethan Olivier,1,1,1,0,0,1.00,0.00,0.00,0.00
+Edward Pezzelli,3,2,2,0,0,1.00,0.00,0.00,0.00
 Decio Gomes,1,0,0,0,0,0.00,0.00,0.00,0.00
-Unassigned,9,0,0,0,0,0.00,0.00,0.00,0.00
-TOTAL,13,0,0,0,0,0.00,0.00,0.00,0.00
+TOTAL,34,13,13,3,3,1.00,3667.38,0.23,47675.97
